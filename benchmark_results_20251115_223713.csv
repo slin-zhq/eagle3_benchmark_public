@@ -1,0 +1,13 @@
+Model,Framework,TPS,TPT (ms),Total Tokens
+qwen3_8b,hf,14.79,67.62,5120
+qwen3_8b,eagle3,34.83,28.75,5145
+qwen3_8b,vllm,37.8,26.45,5120
+qwen3_8b,sglang,41.11,24.33,5120
+qwen3_8b,eagle3_vllm,51.0,19.61,5120
+qwen3_8b,eagle3_sglang,50.68,19.81,5120
+llama3_1_8b,hf,20.96,47.74,5120
+llama3_1_8b,eagle3,73.62,13.67,5140
+llama3_1_8b,vllm,39.11,25.57,5120
+llama3_1_8b,sglang,42.96,23.28,5120
+llama3_1_8b,eagle3_vllm,49.6,20.18,5120
+llama3_1_8b,eagle3_sglang,57.09,17.67,5120
